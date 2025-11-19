@@ -1,0 +1,26 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background-color: #f0f0f0;
+}
+
+.touch-button {
+    padding: 20px 40px;
+    background-color: #007bff;
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+    user-select: none; /* Prevents text selection on touch/click */
+    transition: transform 0.1s ease;
+    /* Prevents default browser handling of potential gestures in this area */
+    touch-action: manipulation; 
+}
+
+/* State when the element is actively being pressed (touch or click) */
+.touch-button:active {
+    transform: scale(0.95); /* Makes the button slightly smaller when pressed */
+    background-color: #0056b3;
+}
